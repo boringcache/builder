@@ -65,7 +65,7 @@ The built-in pipeline:
 
 ```toml
 [tools]
-ruby = "4.0.6"
+ruby = "4.0.10"
 ```
 
 The project file is copied into the build so its Ruby version and Mise settings are respected. The built-in path
